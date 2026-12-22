@@ -40,7 +40,6 @@
       });
     }
 
-    // Tabbing out of the dropdown closes it.
     menu.addEventListener('focusout', function (event) {
       if (!menu.contains(event.relatedTarget)) setOpen(false);
     });
@@ -181,7 +180,6 @@
       setMobileOpen(!mobileNav.classList.contains('is-open'));
     });
 
-    // Following a link inside the panel should not leave it hanging open.
     mobileNav.addEventListener('click', function (event) {
       if (event.target.closest('a')) setMobileOpen(false);
     });
